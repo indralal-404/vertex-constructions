@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexora Constructions</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://i.postimg.cc/13dw0GcT/image.png">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Flowbite -->
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+</head>
+
+<body class="overflow-x-hidden">
+
+<!-- NAVBAR -->
+<nav class="bg-black sticky top-0 z-50">
+  <div class="max-w-7xl flex flex-wrap items-center justify-between mx-auto p-4">
+
+    <a href="#" class="flex items-center gap-2">
+      <img width="30" src="https://i.postimg.cc/13dw0GcT/image.png" alt="logo">
+      <span class="text-xl text-white font-semibold whitespace-nowrap">
+        Vertex Constructions
+      </span>
+    </a>
+
+    <button data-collapse-toggle="navbar-default" type="button"
+      class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-400 rounded-lg md:hidden hover:bg-gray-700 focus:outline-none">
+      <i class="fa-solid fa-bars text-white"></i>
+    </button>
+
+    <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+      <ul class="font-medium flex flex-col lg:flex-row md:space-x-8 mt-4 md:mt-0 p-4 md:p-0 rounded-lg bg-black">
+
+        <li>
+          <a href="#" class="block py-2 px-3 text-white hover:text-gray-300">Home</a>
+        </li>
+
+        <li>
+          <a href="#about" class="block py-2 px-3 text-white hover:text-gray-300">About</a>
+        </li>
+
+        <li>
+          <a href="#services" class="block py-2 px-3 text-white hover:text-gray-300">Services</a>
+        </li>
+
+        <li>
+          <a href="#projects" class="block py-2 px-3 text-white hover:text-gray-300">Projects</a>
+        </li>
+
+        <li>
+          <a href="#contact" class="block py-2 px-3 text-white hover:text-gray-300">Contact</a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!-- HERO -->
+<section>
+  <div class="relative h-screen bg-[url(https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg)] 
+              bg-cover bg-center bg-fixed">
+
+    <!-- Overlay -->
+    <div class="absolute inset-0 bg-black/45"></div>
+
+    <!-- Content -->
+    <div class="relative z-10 flex items-center h-full">
+
+      <div class="max-w-7xl mx-auto w-full px-6 lg:px-24">
+
+        <div class="max-w-4xl">
+
+          <h1 class="text-white text-5xl lg:text-7xl font-extrabold leading-tight">
+            BUILDING HOMES <br>
+            SINCE 1985
+          </h1>
+
+          <div class="flex flex-col sm:flex-row gap-4 mt-8">
+
+            <a href="#projects"
+              class="border border-white text-white px-6 py-3 rounded hover:bg-white hover:text-black transition text-center">
+              EXPLORE OUR WORKS
+            </a>
+
+            <a href="#display"
+              class="border border-white text-white px-6 py-3 rounded hover:bg-white hover:text-black transition text-center">
+              FIND DISPLAY HOMES
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- STATS -->
+<section class="bg-gray-100 py-14">
+  <div class="max-w-7xl mx-auto px-6 md:px-16 grid grid-cols-2 md:grid-cols-4 gap-10 text-center">
+
+    <div>
+      <h1 class="text-4xl font-extrabold">40+</h1>
+      <p class="font-semibold mt-2">YEARS IN BUSINESS</p>
+    </div>
+
+    <div>
+      <h1 class="text-4xl font-extrabold">4.5<i class="fa-solid fa-star"></i></h1>
+      <p class="font-semibold mt-2">GOOGLE RATING</p>
+    </div>
+
+    <div>
+      <h1 class="text-4xl font-extrabold">$1.25M</h1>
+      <p class="font-semibold mt-2">RAISED FOR CHARITY</p>
+    </div>
+
+    <div>
+      <h1 class="text-4xl font-extrabold">80+</h1>
+      <p class="font-semibold mt-2">EMPLOYEES</p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ABOUT -->
+<section id="about" class="py-20">
+
+  <div class="max-w-7xl mx-auto px-6 lg:px-16 flex flex-col lg:flex-row items-center gap-12 mt-10">
+
+    <div class="w-full md:w-1/2">
+      <h1 class="text-3xl font-extrabold mb-6">ABOUT US</h1>
+
+      <p class="text-gray-600 leading-relaxed mb-6">
+        Nexora Constructions is a residential construction company dedicated to building modern, durable, and comfortable homes. Our team combines skilled craftsmanship, quality materials, and thoughtful design to create living spaces families can rely on.
+      </p>
+
+      <button class="bg-black text-white px-5 py-3 rounded hover:bg-gray-800 transition">
+        LEARN MORE
+      </button>
+    </div>
+
+    <div class="w-full md:w-1/2">
+      <img class="w-full rounded-lg object-cover"
+        src="https://images.pexels.com/photos/7734590/pexels-photo-7734590.jpeg" alt="about image">
+    </div>
+
+  </div>
+
+
+  <!-- COMMUNITY -->
+  <div class="max-w-7xl mx-auto px-6 lg:px-16 
+            flex flex-col lg:flex-row items-center 
+            gap-8 lg:gap-12 mt-10">
+
+  <!-- Image -->
+  <div class="w-full lg:w-1/2">
+    <img 
+      class="w-full h-[280px] sm:h-[400px] lg:h-[500px] object-cover rounded-lg"
+      src="https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg" 
+      alt="community image">
+  </div>
+
+  <!-- Content -->
+  <div class="w-full lg:w-1/2 text-center lg:text-left">
+
+    <h1 class="text-3xl lg:text-5xl font-extrabold mb-5">
+      COMMUNITY
+    </h1>
+
+    <p class="text-gray-600 leading-relaxed text-base lg:text-lg mb-7 max-w-xl mx-auto lg:mx-0">
+      We believe in building more than homes. We focus on creating welcoming communities where families can grow, connect, and thrive through thoughtful planning and modern residential living.
+    </p>
+
+    <button class="bg-black text-white px-6 py-3 rounded hover:bg-gray-800 transition">
+      LEARN MORE
+    </button>
+
+  </div>
+
+</div>
+</section>
+
+
+<!-- SERVICES -->
+<section id="services" class="py-20 mt-10 bg-gray-100">
+
+  <div class="text-center mb-14 px-6">
+    <h2 class="text-3xl font-bold">Our Services</h2>
+    <p class="text-gray-600 mt-2">
+      Complete residential construction solutions designed for quality and comfort.
+    </p>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-6 md:px-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+    <div class="bg-white p-6 rounded shadow text-center">
+      <h3 class="text-lg font-semibold mb-3">Residential Construction</h3>
+      <p class="text-gray-600 text-sm">
+        High-quality homes built with durable materials and modern design.
+      </p>
+    </div>
+
+    <div class="bg-white p-6 rounded shadow text-center">
+      <h3 class="text-lg font-semibold mb-3">Villa Design & Build</h3>
+      <p class="text-gray-600 text-sm">
+        Custom villas designed for comfort, style, and functionality.
+      </p>
+    </div>
+
+    <div class="bg-white p-6 rounded shadow text-center">
+      <h3 class="text-lg font-semibold mb-3">Renovation & Remodeling</h3>
+      <p class="text-gray-600 text-sm">
+        Upgrading spaces with modern design and improved structure.
+      </p>
+    </div>
+
+    <div class="bg-white p-6 rounded shadow text-center">
+      <h3 class="text-lg font-semibold mb-3">Interior Finishing</h3>
+      <p class="text-gray-600 text-sm">
+        Stylish interiors crafted for comfort and elegance.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- DISPLAY HOMES -->
+<section id="display" class="py-20">
+
+  <div class="text-center mb-14 px-6">
+    <h2 class="text-3xl font-bold">Display Homes</h2>
+    <p class="text-gray-600 mt-2">
+      Visit our model homes designed for modern and comfortable living.
+    </p>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-6 md:px-16 grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+    <div class="bg-gray-100 rounded overflow-hidden shadow">
+      <img src="https://i.postimg.cc/YC1SvtPf/image.png" class="w-full h-72 object-cover">
+      <div class="p-5">
+        <h3 class="text-xl font-semibold mb-2">Modern Family Villa</h3>
+        <p class="text-gray-600 text-sm mb-4">
+          Spacious villa designed with open living areas and modern architecture.
+        </p>
+        <button class="bg-black text-white px-4 py-2 rounded hover:bg-gray-700">View Details</button>
+      </div>
+    </div>
+
+    <div class="bg-gray-100 rounded overflow-hidden shadow">
+      <img src="https://i.postimg.cc/rFNbsbJP/image.png" class="w-full h-72 object-cover">
+      <div class="p-5">
+        <h3 class="text-xl font-semibold mb-2">Luxury Duplex Home</h3>
+        <p class="text-gray-600 text-sm mb-4">
+          Elegant duplex residence featuring refined interiors and premium spaces.
+        </p>
+        <button class="bg-black text-white px-4 py-2 rounded hover:bg-gray-700">View Details</button>
+      </div>
+    </div>
+
+    <div class="bg-gray-100 rounded overflow-hidden shadow">
+      <img src="https://i.postimg.cc/FzB4BBBG/image.png" class="w-full h-72 object-cover">
+      <div class="p-5">
+        <h3 class="text-xl font-semibold mb-2">Contemporary Urban House</h3>
+        <p class="text-gray-600 text-sm mb-4">
+          Stylish urban home built with efficient planning and clean aesthetics.
+        </p>
+        <button class="bg-black text-white px-4 py-2 rounded hover:bg-gray-700">View Details</button>
+      </div>
+    </div>
+
+    <div class="bg-gray-100 rounded overflow-hidden shadow">
+      <img src="https://i.postimg.cc/HLw3v8h4/image.png" class="w-full h-72 object-cover">
+      <div class="p-5">
+        <h3 class="text-xl font-semibold mb-2">Minimalist Premium Home</h3>
+        <p class="text-gray-600 text-sm mb-4">
+          Modern minimalist home combining simplicity and comfort.
+        </p>
+        <button class="bg-black text-white px-4 py-2 rounded hover:bg-gray-700">View Details</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- WHY US -->
+<section class="bg-gray-100 py-20">
+
+  <div class="text-center mb-14 px-6">
+    <h2 class="text-3xl font-bold">Why Choose Us</h2>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-6 md:px-16 grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+    <div class="bg-white p-6 rounded shadow hover:scale-105 transition">
+      <h3 class="font-bold mb-3">Quality Construction</h3>
+      <p class="text-gray-600">We use durable materials and trusted construction methods.</p>
+    </div>
+
+    <div class="bg-white p-6 rounded shadow hover:scale-105 transition">
+      <h3 class="font-bold mb-3">Experienced Team</h3>
+      <p class="text-gray-600">Our team brings years of experience and attention to detail.</p>
+    </div>
+
+    <div class="bg-white p-6 rounded shadow hover:scale-105 transition">
+      <h3 class="font-bold mb-3">Modern Design</h3>
+      <p class="text-gray-600">Functional layouts and contemporary residential aesthetics.</p>
+    </div>
+
+    <div class="bg-white p-6 rounded shadow hover:scale-105 transition">
+      <h3 class="font-bold mb-3">Reliable Delivery</h3>
+      <p class="text-gray-600">Projects completed on time while maintaining high standards.</p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- CTA -->
+<section class="py-16">
+
+  <div class="max-w-7xl mx-auto bg-gray-100 rounded-lg p-8 md:p-10 flex flex-col lg:flex-row justify-between items-start md:items-center gap-6 px-6 md:px-10">
+
+    <div>
+      <h2 class="text-3xl font-extrabold mb-2">CHAT WITH US</h2>
+      <p class="text-gray-600">
+        Have questions? Get in touch with our friendly team.
+      </p>
+    </div>
+
+    <a href="#contact"
+      class="bg-black text-white px-5 py-3 rounded hover:bg-gray-700 transition">
+      GET IN TOUCH
+    </a>
+
+  </div>
+</section>
+
+
+<!-- PROJECTS -->
+<section id="projects" class="py-20">
+
+  <div class="max-w-7xl mx-auto px-6 md:px-16 flex flex-col lg:flex-row justify-between items-start md:items-center gap-4 mb-14">
+
+    <div>
+      <h2 class="text-3xl font-extrabold mb-2">OUR PROJECTS</h2>
+      <p class="text-gray-600">
+        Explore some of our recent residential projects designed for modern living.
+      </p>
+    </div>
+
+    <p class="font-semibold hover:text-gray-500 cursor-pointer">
+      VIEW ALL <i class="fa-solid fa-angle-right"></i>
+    </p>
+  </div>
+
+
+  <div class="max-w-7xl mx-auto px-6 md:px-16 grid grid-cols-1 lg:grid-cols-2 lg:grid-cols-3 gap-8">
+
+    <div class="bg-gray-100 rounded shadow pb-6 overflow-hidden">
+      <img class="w-full h-72 object-cover" src="https://i.pinimg.com/1200x/9a/20/c0/9a20c026f1d9eb0363fb845a6ce47dcb.jpg">
+
+      <div class="p-5 text-center">
+        <h3 class="text-2xl font-semibold mb-3">Luxury Living Interior</h3>
+
+        <p class="text-gray-600 mb-5">
+          Elegant interiors with warm lighting and premium finishes.
+        </p>
+
+        <button class="bg-black text-white px-4 py-2 rounded hover:bg-gray-700">
+          Read More
+        </button>
+      </div>
+    </div>
+
+
+    <div class="bg-gray-100 rounded shadow pb-6 overflow-hidden">
+      <img class="w-full h-72 object-cover" src="https://i.pinimg.com/1200x/51/1d/0f/511d0f82dbc0c68dba2235810ad39c5d.jpg">
+
+      <div class="p-5 text-center">
+        <h3 class="text-2xl font-semibold mb-3">Contemporary Poolside Villa</h3>
+
+        <p class="text-gray-600 mb-5">
+          Stylish modern home with sleek architecture and open spaces.
+        </p>
+
+        <button class="bg-black text-white px-4 py-2 rounded hover:bg-gray-700">
+          Read More
+        </button>
+      </div>
+    </div>
+
+
+    <div class="bg-gray-100 rounded shadow pb-6 overflow-hidden">
+      <img class="w-full h-72 object-cover" src="https://i.pinimg.com/1200x/cb/e6/89/cbe6897f1331ef318c7afd56fe47d4ae.jpg">
+
+      <div class="p-5 text-center">
+        <h3 class="text-2xl font-semibold mb-3">Elegant Master Suite</h3>
+
+        <p class="text-gray-600 mb-5">
+          Sophisticated bedroom featuring modern design and premium comfort.
+        </p>
+
+        <button class="bg-black text-white px-4 py-2 rounded hover:bg-gray-700">
+          Read More
+        </button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- TESTIMONIALS -->
+<section class="py-20 bg-gray-100">
+
+  <div class="text-center mb-14 px-6">
+    <h2 class="text-3xl font-bold">What Our Clients Say</h2>
+    <p class="text-gray-600 mt-2">Hear from homeowners who trusted us.</p>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-6 md:px-16 grid grid-cols-1 lg:grid-cols-2 lg:grid-cols-3 gap-8">
+
+    <div class="bg-white p-6 rounded shadow">
+      <p class="text-gray-600">
+        “Nexora Constructions delivered our home exactly as promised.”
+      </p>
+      <h4 class="mt-4 font-semibold">— Arun Kumar</h4>
+    </div>
+
+    <div class="bg-white p-6 rounded shadow">
+      <p class="text-gray-600">
+        “Professional team and smooth process from start to finish.”
+      </p>
+      <h4 class="mt-4 font-semibold">— Meera Nair</h4>
+    </div>
+
+    <div class="bg-white p-6 rounded shadow">
+      <p class="text-gray-600">
+        “Excellent workmanship and timely project delivery.”
+      </p>
+      <h4 class="mt-4 font-semibold">— Rahul Menon</h4>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="py-20">
+
+  <div class="max-w-7xl mx-auto px-6 md:px-16 grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+
+    <div>
+      <h2 class="text-4xl font-bold mb-5">Contact Us</h2>
+
+      <p class="text-gray-600 mb-8 leading-relaxed">
+        Let’s discuss your dream home and bring your ideas to life.
+      </p>
+
+      <div class="space-y-4 text-gray-700">
+        <div>
+          <h4 class="font-semibold">Location</h4>
+          <p>Kochi, Kerala</p>
+        </div>
+
+        <div>
+          <h4 class="font-semibold">Phone</h4>
+          <p>+91 98765 43210</p>
+        </div>
+
+        <div>
+          <h4 class="font-semibold">Email</h4>
+          <p>info@vertexconstructions.com</p>
+        </div>
+      </div>
+    </div>
+
+
+    <form class="bg-gray-100 p-8 rounded shadow-sm space-y-5">
+
+      <input type="text" placeholder="Name"
+        class="w-full border border-gray-300 p-3 rounded focus:outline-none focus:ring-1 focus:ring-black">
+
+      <input type="email" placeholder="Email"
+        class="w-full border border-gray-300 p-3 rounded focus:outline-none focus:ring-1 focus:ring-black">
+
+      <input type="text" placeholder="Phone"
+        class="w-full border border-gray-300 p-3 rounded focus:outline-none focus:ring-1 focus:ring-black">
+
+      <textarea placeholder="Message"
+        class="w-full border border-gray-300 p-3 rounded h-32 focus:outline-none focus:ring-1 focus:ring-black"></textarea>
+
+      <button class="bg-black text-white px-6 py-3 rounded hover:bg-gray-800 transition">
+        Send Message
+      </button>
+
+    </form>
+
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="bg-black text-gray-300 py-14">
+
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+
+    <div>
+      <img width="35" src="https://i.postimg.cc/13dw0GcT/image.png" alt="logo">
+
+      <h2 class="text-white text-lg font-semibold mb-4">
+        Vertex Constructions
+      </h2>
+
+      <p class="text-sm leading-relaxed">
+        Building modern residential spaces with quality craftsmanship and thoughtful design.
+      </p>
+    </div>
+
+
+    <div>
+      <h3 class="text-white font-semibold mb-4">Quick Links</h3>
+
+      <ul class="space-y-2 text-sm">
+        <li><a href="#" class="hover:text-white">Home</a></li>
+        <li><a href="#about" class="hover:text-white">About</a></li>
+        <li><a href="#services" class="hover:text-white">Services</a></li>
+        <li><a href="#projects" class="hover:text-white">Projects</a></li>
+        <li><a href="#contact" class="hover:text-white">Contact</a></li>
+      </ul>
+    </div>
+
+
+    <div>
+      <h3 class="text-white font-semibold mb-4">Services</h3>
+
+      <ul class="space-y-2 text-sm">
+        <li>Residential Construction</li>
+        <li>Villa Design & Build</li>
+        <li>Renovation & Remodeling</li>
+        <li>Interior Finishing</li>
+      </ul>
+    </div>
+
+
+    <div>
+      <h3 class="text-white font-semibold mb-4">Contact</h3>
+
+      <p class="text-sm">Kochi, Kerala</p>
+      <p class="text-sm mt-2">+91 98765 43210</p>
+      <p class="text-sm mt-2">info@vertexconstructions.com</p>
+
+      <div class="mt-4">
+        <h4 class="text-white text-sm font-medium mb-2">Working Hours</h4>
+        <p class="text-sm">Mon - Sat: 9 AM - 6 PM</p>
+        <p class="text-sm">Sunday: Closed</p>
+      </div>
+    </div>
+
+  </div>
+
+
+  <div class="text-center text-sm text-gray-500 mt-10 border-t border-gray-700 pt-6">
+    © 2026 Vertex Constructions. All Rights Reserved.
+  </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+
+</body>
+</html>
